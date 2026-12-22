@@ -2,7 +2,7 @@
 
 **Para:** Gerencia de RetailAndina S.A. 
 
-**De:** Equipo de Business Intelligence - Bryan Magrisca y Doménica Martínez
+**De:** Equipo de Business Intelligence
 
 **Fecha:** 21/12/2026
 
